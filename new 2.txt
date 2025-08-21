@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>React Button Calculator</title>
+ <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+ <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+ <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+ <style>
+  body {
+   font-family: Arial, sans-serif;
+       text-align: center;
+       margin-top: 50px;
+       background-color: #f9f9f9;
+     }
+ 
+     .container {
+       display: inline-block;
+       padding: 30px;
+       background: white;
+       border-radius: 12px;
+       box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+     }
+	 
+	 button:
+ 
